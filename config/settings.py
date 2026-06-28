@@ -41,7 +41,7 @@ INSTALLED_APPS = [
     'core',
     'townships',
     'reservations',
-    'dashboard'
+    'dashboard',
     'api',
 ]
 
